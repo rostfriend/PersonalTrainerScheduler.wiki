@@ -1,0 +1,1 @@
+Personal Trainer Scheduler is a smart system, which helps gym administrators easily register clients for a training sessions. 
